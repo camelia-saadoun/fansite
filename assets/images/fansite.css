@@ -59,6 +59,10 @@ body {
     font-family: Arial, Helvetica, sans-serif;
 }
 
+/* ---------------------------------------------------------ACCUEIL--------------------------------------------------------------*/
+
+
+
 /*---------------MAIN--------------*/
 /* le titre "Le duo de choc!"*/
 
@@ -121,10 +125,63 @@ body {
     background-repeat: no-repeat;
 }
 
+/* bio */
 .conteneur-duo>.bio {
     font-size: large;
     margin-top: 30px;
     margin-bottom: 80px;
+}
+
+/* ---------------------------------------------------------Média---------------------------------------------------------*/
+
+#titre_média {
+    margin-top: 30px;
+    color: beige;
+    text-align: center;
+    font-size: 80px;
+    border: 1px solid orange;
+    font-family: Arial, Helvetica, sans-serif;
+
+
+
+}
+
+/* les 2 div d'Hinata et Kageyama*/
+.conteneur-duo-media {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 80px;
+    width: 400px;
+
+}
+
+/* .conteneur-duo-media:hover img{
+    transform: scale(1.1);
+    border-radius: 8px;
+}
+.conteneur-duo-media:hover{
+    opacity: 1;
+    border-radius: 8px;
+} */
+
+/* #hinata-media::after{
+    content: "lorem12";
+} */
+
+#hinata-media {
+    background-image: url('/assets/images/hinata_kageyama1.png');
+    background-size: cover;
+    background-position: center;
+    /*par défaut l'image est centrée mais backgroun-position:center permet de centrer l'image*/
+    background-repeat: no-repeat;
+}
+
+#kageyama-media {
+    background-image: url('/assets/images/hinata_kageyama2.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }
 
 
@@ -149,7 +206,7 @@ footer {
     /*border: 1px solid black;*/
     margin-top: -2rem;
     width: 20rem;
-    
+
 }
 
 /*pour enlever les traits en dessous des liens*/
@@ -159,12 +216,12 @@ a {
     font-size: small;
     color: black;
 
-
-   background-color: transparent;
+    /*pour donner la couleur aux boutons*/
+    background-color: transparent;
     text-decoration: none;
     padding: 10px;
     border: 1px solid black;
-    color: orange ;
+    color: orange;
     margin-top: 10px;
     z-index: 900;
     gap: 10px;
@@ -175,8 +232,9 @@ a {
     color: orange;
     border: 1px orange;
     font-family: Arial, Helvetica, sans-serif;
-   
-} 
+
+}
+
 /* le mot "Menu" dans le footer*/
 .menu-footer {
     font-family: Arial, Helvetica, sans-serif;
@@ -192,11 +250,18 @@ a {
     justify-content: center;
     list-style: none;
     gap: 10px;
-   
-    
-    
+
+
+
 }
 
 .crédits {
-    color: orange;
+    font-weight: bold;
+    background: linear-gradient(90deg, orange, black);
+    -webkit-background-clip: text;
+    /* Safari / Chrome */
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    /* Firefox (expérimental) */
+    color: transparent;
 }
