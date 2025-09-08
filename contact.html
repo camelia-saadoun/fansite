@@ -25,13 +25,36 @@
         </div>
 
     </header>
-    <main>
-     
+
+    <main class="body">
+        <!-- <h2 class="titrecontact"> Envie de leur écrire? N'hésitez pas à leur envoyer un message de soutien ! </h2> -->
+        <div class="bodycontact">
+            <h1 class="titrecontact"> Envie de leur écrire? N'hésitez pas à leur envoyer un message de soutien ! </h1>
+            <form id="contact" action="messagerecu.html" method="post">
+                <ul>
+                    <li>
+                        <label for="name"> Prénom&nbsp;:</label>
+                        <input type="text" id="name" name="user_name" />
+                    </li>
+                    <li>
+                        <label for="mail">E-mail&nbsp;:</label>
+                        <input type="email" id="mail" name="user_mail" />
+                    </li>
+                    <li>
+                        <label for="msg">Message&nbsp;:</label>
+                        <textarea id="msg" name="user_message"></textarea>
+                    </li>
+                </ul>
+                <div class="button">
+                    <button type="submit">Envoyer le message</button>
+                </div>
+            </form>
+        </div>
     </main>
 
-    
 
-      <footer>
+
+    <footer>
 
         <div class="lgf">
             <div><img id="logo-footer" src="/assets/images/ban.png" height="150px"></div>
