@@ -114,13 +114,13 @@ body {
 }
 
 #hinata {
-    background-image: url('/assets/images/hinata_accueil.png');
+    background-image: url('hinata_accueil.png');
     background-size: cover;
     background-repeat: no-repeat;
 }
 
 #kageyama {
-    background-image: url('/assets/images/kageyama_accueil.png');
+    background-image: url('kageyama_accueil.png');
     background-size: cover;
     background-repeat: no-repeat;
 }
@@ -159,7 +159,7 @@ body {
 
 
 #hinata-media {
-    background-image: url('/assets/images/hinata_kageyama1.png');
+    background-image: url('hinata_kageyama1.png');
     background-size: cover;
     background-position: center;
     /*par défaut l'image est centrée mais backgroun-position:center permet de centrer l'image*/
@@ -167,7 +167,7 @@ body {
 }
 
 #kageyama-media {
-    background-image: url('/assets/images/hinata_kageyama2.png');
+    background-image: url('hinata_kageyama2.png');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -186,7 +186,7 @@ body {
 
 
 .body {
-    background-image: url('/assets/images/team-haikyuu.png');
+    background-image: url('team-haikyuu.png');
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
